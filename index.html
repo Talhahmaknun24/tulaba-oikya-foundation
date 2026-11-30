@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ত্বলাবা ঐক্য ফাউন্ডেশন বাংলাদেশ</title>
+<meta name="description" content="ত্বলাবা ঐক্য ফাউন্ডেশন বাংলাদেশ — ছাত্রদের ঐক্যের ভিত্তিতে গড়া একটি সঞ্চয় ফাউন্ডেশন। নিয়মাবলী, ইউজার অ্যাপ ডাউনলোড ও ইউজার ম্যানুয়াল।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green-deep:#0b3d2c;
+    --green:#14684d;
+    --green-light:#eaf6ef;
+    --gold:#d4a017;
+    --gold-light:#f6c945;
+    --ink:#1d2b24;
+    --muted:#5a6b60;
+    --line:#dfeee4;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Hind Siliguri',system-ui,-apple-system,'Noto Sans Bengali',sans-serif;
+    color:var(--ink);background:#fff;line-height:1.75;
+  }
+  h1,h2,h3,.brand-name{font-family:'Baloo Da 2','Hind Siliguri',system-ui,sans-serif}
+  a{color:inherit}
+  .wrap{max-width:960px;margin:0 auto;padding:0 18px}
+
+  /* ---------- nav ---------- */
+  nav{
+    position:sticky;top:0;z-index:50;
+    background:var(--green-deep);color:#fff;
+    box-shadow:0 2px 12px rgba(0,0,0,.25);
+  }
+  .nav-in{display:flex;align-items:center;gap:10px;padding:10px 18px;max-width:960px;margin:0 auto}
+  .nav-logo{width:44px;height:44px;flex:0 0 44px;border-radius:12px;overflow:hidden;border:2px solid var(--gold);background:#000}
+  .nav-logo img{width:100%;height:100%;object-fit:cover;display:block}
+  .brand-name{font-size:17px;font-weight:700;line-height:1.3;flex:1}
+  .brand-name small{display:block;font-size:11px;font-weight:500;color:#cfe8d8;font-family:'Hind Siliguri',sans-serif}
+  .nav-links{display:none;gap:16px;font-size:15px;font-weight:600}
+  .nav-links a{text-decoration:none;color:#e8f5ec}
+  .nav-links a:hover{color:var(--gold-light)}
+  @media (min-width:760px){.nav-links{display:flex}}
+
+  /* ---------- hero ---------- */
+  header.hero{
+    background:linear-gradient(160deg,#0b3d2c 0%,#0f5240 55%,#14684d 100%);
+    color:#fff;text-align:center;padding:44px 18px 52px;
+  }
+  .logo-card{
+    width:210px;margin:0 auto 22px;padding:14px;
+    background:#000;border:3px solid var(--gold);border-radius:24px;
+    box-shadow:0 10px 30px rgba(0,0,0,.45);
+  }
+  .logo-card img{width:100%;display:block;border-radius:12px}
+  .hero h1{font-size:30px;line-height:1.35;font-weight:800}
+  @media (min-width:760px){.hero h1{font-size:40px}}
+  .hero .en{font-size:16px;color:#cfe8d8;margin-top:6px;letter-spacing:.4px}
+  .hero .tag{font-size:17px;color:#f3e2a0;margin:14px auto 0;max-width:560px}
+  .btn{
+    display:inline-block;margin-top:26px;padding:13px 28px;border-radius:999px;
+    background:linear-gradient(180deg,var(--gold-light),var(--gold));
+    color:#241a00;font-weight:700;font-size:18px;text-decoration:none;
+    box-shadow:0 6px 18px rgba(0,0,0,.35);border:2px solid #b98a0e;
+  }
+  .btn:hover{filter:brightness(1.06)}
+  .btn.small{font-size:16px;padding:11px 24px;margin-top:18px}
+  .btn-note{display:block;margin-top:10px;font-size:13px;color:#cfe8d8}
+
+  /* ---------- sections ---------- */
+  section{padding:44px 0}
+  section.alt{background:var(--green-light)}
+  h2{
+    font-size:25px;color:var(--green-deep);text-align:center;margin-bottom:6px;
+  }
+  h2::after{content:"";display:block;width:64px;height:4px;background:var(--gold);border-radius:2px;margin:10px auto 0}
+  .sub{text-align:center;color:var(--muted);margin-bottom:26px;font-size:16px}
+  p.intro{font-size:17px;max-width:720px;margin:0 auto;text-align:center}
+
+  /* ---------- fact cards ---------- */
+  .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:28px}
+  @media (min-width:760px){.facts{grid-template-columns:repeat(5,1fr)}}
+  .fact{
+    background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);
+    border-radius:14px;padding:16px 12px;text-align:center;
+    box-shadow:0 2px 8px rgba(11,61,44,.06);
+  }
+  .fact .v{font-family:'Baloo Da 2',sans-serif;font-size:22px;font-weight:800;color:var(--green);line-height:1.3}
+  .fact .k{font-size:14px;color:var(--muted);margin-top:4px}
+  .fact .d{font-size:13px;color:var(--muted)}
+
+  /* ---------- rules ---------- */
+  ol.rules{list-style:none;counter-reset:r}
+  ol.rules li{
+    counter-increment:r;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:16px 16px 16px 64px;margin-bottom:12px;
+    position:relative;box-shadow:0 2px 8px rgba(11,61,44,.05);
+  }
+  ol.rules li::before{
+    content:counter(r, bengali);
+    position:absolute;left:14px;top:16px;width:36px;height:36px;border-radius:50%;
+    background:var(--green);color:#fff;font-family:'Baloo Da 2',sans-serif;
+    font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center;
+  }
+  .note-box{
+    background:#fff8e1;border:1px solid #f0d48a;border-radius:14px;
+    padding:16px 18px;margin-top:18px;font-size:16px;
+  }
+  .note-box b{color:#8a6d00}
+
+  /* ---------- download ---------- */
+  .dl-box{
+    background:var(--green-deep);color:#fff;border-radius:20px;
+    padding:32px 22px;text-align:center;
+    box-shadow:0 10px 28px rgba(11,61,44,.35);
+  }
+  .dl-box h3{font-size:24px;margin-bottom:8px}
+  .dl-box p{color:#cfe8d8;font-size:16px}
+  .dl-box .ver{display:inline-block;margin-top:12px;background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 14px;font-size:14px}
+  .dl-box .btn{margin-top:22px}
+
+  /* ---------- manual ---------- */
+  ol.manual{list-style:none;counter-reset:m}
+  ol.manual li{
+    counter-increment:m;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:16px 16px 16px 64px;margin-bottom:12px;
+    position:relative;box-shadow:0 2px 8px rgba(11,61,44,.05);
+  }
+  ol.manual li::before{
+    content:counter(m, bengali);
+    position:absolute;left:14px;top:16px;width:36px;height:36px;border-radius:50%;
+    background:var(--gold);color:#241a00;font-family:'Baloo Da 2',sans-serif;
+    font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center;
+  }
+  ol.manual h3{font-size:18px;color:var(--green-deep);margin-bottom:4px}
+  ol.manual p{font-size:16px;color:var(--ink)}
+
+  /* ---------- contact ---------- */
+  .contacts{display:grid;grid-template-columns:1fr;gap:14px}
+  @media (min-width:640px){.contacts{grid-template-columns:1fr 1fr}}
+  .contact{
+    display:block;background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:18px;text-decoration:none;box-shadow:0 2px 8px rgba(11,61,44,.05);
+  }
+  .contact:hover{border-color:var(--gold)}
+  .contact .role{font-size:15px;color:var(--muted)}
+  .contact .num{font-family:'Baloo Da 2',sans-serif;font-size:22px;font-weight:700;color:var(--green);direction:ltr;text-align:right}
+  .contact .call{font-size:13px;color:var(--gold);font-weight:700}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--green-deep);color:#cfe8d8;text-align:center;padding:26px 18px}
+  footer .fname{font-family:'Baloo Da 2',sans-serif;font-size:18px;color:#fff;margin-bottom:4px}
+  footer p{font-size:14px}
+
+  .end-dl{text-align:center;padding:10px 0 44px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <div class="nav-logo"><img src="./logo.jpg" alt="ত্বলাবা ঐক্য ফাউন্ডেশন বাংলাদেশের লোগো"></div>
+    <div class="brand-name">ত্বলাবা ঐক্য ফাউন্ডেশন বাংলাদেশ
+      <small>Students Unity Foundation Bangladesh</small>
+    </div>
+    <div class="nav-links">
+      <a href="#porichiti">পরিচিতি</a>
+      <a href="#niom">নিয়মাবলী</a>
+      <a href="#download">অ্যাপ ডাউনলোড</a>
+      <a href="#manual">ইউজার ম্যানুয়াল</a>
+      <a href="#jogajog">যোগাযোগ</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="logo-card"><img src="./logo.jpg" alt="ত্বলাবা ঐক্য ফাউন্ডেশন বাংলাদেশের লোগো"></div>
+  <h1>ত্বলাবা ঐক্য ফাউন্ডেশন বাংলাদেশ</h1>
+  <p class="en">Students Unity Foundation Bangladesh</p>
+  <p class="tag">ছাত্রদের ঐক্যের ভিত্তিতে গড়া একটি সঞ্চয় ফাউন্ডেশন</p>
+  <a class="btn" href="https://drive.google.com/file/d/1pcOiwbTV7WxZTNJo26DhRoBczEssejm0/view">📥 ইউজার অ্যাপ ডাউনলোড করুন</a>
+  <span class="btn-note">ইউজার অ্যাপ • সংস্করণ ১.০.১৭ • অ্যান্ড্রয়েড</span>
+</header>
+
+<section id="porichiti">
+  <div class="wrap">
+    <h2>পরিচিতি</h2>
+    <p class="sub">ফাউন্ডেশন সম্পর্কে</p>
+    <p class="intro">ত্বলাবা ঐক্য ফাউন্ডেশন বাংলাদেশ — ছাত্রদের ঐক্যের ভিত্তিতে গড়া একটি সঞ্চয় ফাউন্ডেশন। সদস্যরা প্রতি মাসে নির্দিষ্ট চাঁদা জমা দেন; জমা টাকা থেকে প্রয়োজনে ঋণ নেওয়া যায়; কল্যাণমূলক কাজে অতিরিক্ত অর্থ ব্যবহৃত হয়। মেয়াদ: ২০২৭–২০৩০ সাল। বছরে একটি বার্ষিক সভা হয়।</p>
+
+    <div class="facts">
+      <div class="fact">
+        <div class="v">২১০ টাকা</div>
+        <div class="k">মাসিক সঞ্চয়</div>
+        <div class="d">প্রতি অ্যাকাউন্টে; অতিরিক্ত ১০ টাকা কল্যাণমূলক কাজে</div>
+      </div>
+      <div class="fact">
+        <div class="v">১০০ টাকা</div>
+        <div class="k">ফরম ফি</div>
+        <div class="d">ফরম সংগ্রহের সময় একবার</div>
+      </div>
+      <div class="fact">
+        <div class="v">২০ টাকা</div>
+        <div class="k">জরিমানা</div>
+        <div class="d">বিলম্বে প্রতি মাসে</div>
+      </div>
+      <div class="fact">
+        <div class="v">২০২৭–২০৩০</div>
+        <div class="k">মেয়াদ</div>
+        <div class="d">২০২৭ হতে ২০৩০ সাল পর্যন্ত</div>
+      </div>
+      <div class="fact">
+        <div class="v">শাবান ১৮</div>
+        <div class="k">বার্ষিক সভা</div>
+        <div class="d">শবে বরাতের ৩য় দিন, বছরে ১টি মিটিং</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="niom" class="alt">
+  <div class="wrap">
+    <h2>নিয়মাবলী</h2>
+    <p class="sub">ফাউন্ডেশনের সাধারণ নিয়মাবলী ও শর্তাবলী</p>
+    <ol class="rules">
+      <li>১০০ টাকা জমা দিয়ে ফরম সংগ্রহ করতে হবে।</li>
+      <li>প্রতি মাসে ২১০ টাকা করে জমা দিতে হবে। অতিরিক্ত ১০ টাকা যে কোন কল্যাণ মূলক কাজে ব্যবহৃত হবে।</li>
+      <li>নির্দিষ্ট সময়ে টাকা জমা না দিতে পারলে, বিলম্বকৃত প্রত্যেক মাসের জন্য ২০ টাকা করে জরিমানা দিতে হবে, এবং কোন সদস্য টাকা জমা না দিয়ে টানা ৩মাস সংযোগ বিচ্ছিন্ন রাখলে তার নাম কেটে দেওয়া হবে, এবং পরবর্তীতে সংযোগ দিতে চাইলে নতুন করে ফরম সংগ্রহ করে সংযোগ দিতে হবে।</li>
+      <li>প্রত্যেক সদস্যের মাসিক সঞ্চয় নিজ দায়িত্বে দায়িত্বশীল লোকের কাছে জমা দিতে হবে। (অর্থাৎ প্রতি ইংরেজী মাসের ১-থেকে ১০ তারিখের ভিতরে ধার্যকৃত টাকা জমা দিতে হবে) যদি কোন সদস্য অগ্রিম কোন মাসের টাকা জমা দিতে চায় তাহলে সে জমা দিতে পারবে। নগদ বিকাশ বা অন্য কোন একাউন্টের মাধ্যমে টাকা জমা দিতে হলে প্রয়োজনীয় খরচ সহ জমা দিতে হবে।</li>
+      <li>মেয়াদ শেষ হওয়া পর্যন্ত (অর্থাৎ ২০২৭ হতে ২০৩০ সাল পর্যন্ত) কোন সদস্য ফাউন্ডেশন থেকে বের হতে পারবে না; যদি কোন কারণবশত বের হতে চায় তবে পূর্ণ ১ বছর হওয়ার পর পরবর্তী বছরে বের হওয়ার ৩মাস পূর্বে কমিটিকে অবগত করতে হবে, এবং বছরের শেষ মিটিংয়ের পর তার হিসাব বুঝে নিবে, কিন্তু কোন লভ্যাংশ দেওয়া হবে না।</li>
+      <li>কোন সদস্য যদি একাধিক একাউন্ট করতে চায়, তবে ১টি ফরমেই করতে পারবে।</li>
+      <li>ফাউন্ডেশনের ভাবমূর্তি ক্ষুন্ন হয় এমন কোন কাজ করা যাবে না এবং ফাউন্ডেশনের কোন সদস্য, কমিটিকে নিয়ে সমালোচনা করা বা উস্কানী মূলক কোন কথাবার্তা প্রকাশ করলে পরামর্শ মাফিক সে সদস্যকে তৎক্ষণাত বহিষ্কার করা হবে।</li>
+      <li>সকল সিদ্ধান্ত শূরা সদস্যের পরামর্শ অনুযায়ী হবে। এবং যাকে যে দায়িত্ব দেওয়া হবে, তা আমানত হিসেবে পালন করতে হবে।</li>
+      <li>ফাউন্ডেশনের নিয়ম শৃঙ্খলা মানা বাধ্যতামূলক। নিয়ম ভঙ্গ করলে কমিটির সিদ্ধান্ত অনুযায়ী যে কোন শাস্তি মূলক ব্যবস্থা নেওয়া হবে।</li>
+      <li>যদি পরবর্তীতে উক্ত ফাউন্ডেশনে কেউ যোগ দিতে চায়, তাহলে আসল ও লভ্যাংশ সমপরিমাণ প্রদান করে যোগ দিতে হবে। এবং প্রত্যেক সদস্যকে লভ্যাংশের সাথে লসের হার অবশ্যই বহন করতে হবে।</li>
+      <li>বছরে ১টি মিটিং হবে, অনলাইনে ও অফলাইনে। শবে বরাতের ৩য় দিন (অর্থাৎ শাবান মাসের ১৮ তারিখে)। যদি কোন সদস্য কোন কারণে উপস্থিত না থাকতে পারে তাহলে অবশ্যই পূর্বেই যোগাযোগ করতে হবে।</li>
+      <li>কোন সদস্য যদি বিশেষ কোন প্রয়োজনে ঋণ নিতে চায়, তাহলে শূরা সদস্যের পরামর্শ অনুযায়ী তার আদায় কৃত টাকার ভিতরে ঋণ নিতে পারবে। তবে অবশ্যই ঐ ঋণের জন্য ১জন জামিনদার সাথে আনতে হবে। এবং ৫ হাজার টাকার কমে কোন সদস্যকে ঋণ দেওয়া হবে না।</li>
+      <li>আল্লাহ তায়ালা না করুক, যদি কোন সদস্য দুনিয়া থেকে বিদায় হয়ে যায়, তাহলে তার পাওনা লভ্যাংশ সহ তার দায়িত্বশীল পরিবারের হাতে বুঝিয়ে দেওয়া হবে। (ইনশাআল্লাহ)</li>
+      <li>যদি কোন সদস্য পূর্ণ ১ বছর কোনরূপ তাগাদা ছাড়া সময়মত লেনদেন পরিশোধ করে, তাহলে তাকে বছরের শেষ মিটিংয়ে বিশেষ পুরস্কার প্রদান করা হবে। তবে অবশ্যই মিটিংয়ে স্ব-শরীরে উপস্থিত থাকতে হবে।</li>
+      <li>প্রয়োজনে যোগাযোগ: সভাপতি: ০১৯১৮-০৮৩৯৫৪, সাধারণ সম্পাদক: ০১৭২৪-৫১৪৭৪০, কোষাধ্যক্ষ: ০১৬২৪-৭১৯৯৭৬, বিকাশ ও নগদ: ০১৭৮৩-৫০১৯৪৩</li>
+    </ol>
+    <div class="note-box"><b>বি: দ্র:</b> কোন সদস্য কোষাধ্যক্ষের কাছে হিসাব চাইতে পারবে না, শুধুমাত্র সভাপতি ও সাধারণ সম্পাদকের কাছ থেকে নিজের হিসাব বুঝে নিতে পারবে।</div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap">
+    <h2>অ্যাপ ডাউনলোড</h2>
+    <p class="sub">ফাউন্ডেশনের ইউজার অ্যাপ — আপনার হিসাব এখন হাতের মুঠোয়</p>
+    <div class="dl-box">
+      <h3>ত্বলাবা ঐক্য ফাউন্ডেশন</h3>
+      <p>ইউজার অ্যাপ — মাসিক চাঁদা জমা দিন, রশিদ ডাউনলোড করুন, নিজের হিসাব দেখুন, নোটিশ পান।</p>
+      <span class="ver">সংস্করণ ১.০.১৭ • অ্যান্ড্রয়েড</span><br>
+      <a class="btn" href="https://drive.google.com/file/d/1pcOiwbTV7WxZTNJo26DhRoBczEssejm0/view">📥 ইউজার অ্যাপ ডাউনলোড করুন</a>
+    </div>
+  </div>
+</section>
+
+<section id="manual" class="alt">
+  <div class="wrap">
+    <h2>ইউজার ম্যানুয়াল</h2>
+    <p class="sub">অ্যাপ ব্যবহারের পুরো নির্দেশনা — ধাপে ধাপে</p>
+    <ol class="manual">
+      <li>
+        <h3>অ্যাপ ডাউনলোড ও ইনস্টল</h3>
+        <p>উপরের ডাউনলোড বোতাম থেকে অ্যাপটি (APK) নামিয়ে ইনস্টল করুন। ফোনে "অজানা উৎস থেকে ইনস্টল"-এর অনুমতি চাইলে অনুমতি দিন।</p>
+      </li>
+      <li>
+        <h3>অ্যাকাউন্ট তৈরি</h3>
+        <p>তিনভাবে অ্যাকাউন্ট খোলা যায় — Google সাইন-ইন, ইমেইল লিংক, অথবা ইমেইল ও পাসওয়ার্ড। নাম ও আসল ফোন নম্বর দিতে হয়। (ফোনে OTP কোড আসে না — OTP-র ব্যবস্থা নেই।)</p>
+      </li>
+      <li>
+        <h3>ভর্তির ফরম</h3>
+        <p>অ্যাকাউন্ট খোলার পর ভর্তির ফরম আসবে। নতুন সদস্য হলে "নতুন" বাছুন; আগে থেকে সদস্য হয়ে থাকলে "পুরাতন" বেছে আপনার সদস্য নং লিখুন। ফরম জমা দিলে কমিটি অনুমোদন করবে — অনুমোদন হলে আপনি সদস্য।</p>
+      </li>
+      <li>
+        <h3>হোম ড্যাশবোর্ড</h3>
+        <p>নিজের হিসাব, জমার চার্ট, বকেয়া — সব নিজের হোমে দেখা যায়। নিজের হিসাব শুধু নিজেই দেখতে পাবেন।</p>
+      </li>
+      <li>
+        <h3>পেমেন্ট করা</h3>
+        <p>মাসিক চাঁদা = আপনার অ্যাকাউন্ট সংখ্যা × ২১০ টাকা। বিকাশ/নগদ নম্বর ০১৭৮৩-৫০১৯৪৩-এ টাকা পাঠিয়ে TrxID ও টাকার পরিমাণ লিখে জমা দিন। কমিটি অনুমোদন করলে টাকাটা খাতায় উঠবে। (কম টাকা দিলে "আংশিক জমা" বলে জানানো হবে।)</p>
+      </li>
+      <li>
+        <h3>রশিদ</h3>
+        <p>অনুমোদিত পেমেন্টের রশিদ দেখা, ডাউনলোড ও শেয়ার করা যায়। প্রতিটি রশিদে একটি রশিদ নম্বর থাকে।</p>
+      </li>
+      <li>
+        <h3>প্রোফাইল</h3>
+        <p>নিজের প্রোফাইল কার্ড (নাম, সদস্য নং, যোগদানের তারিখ, অ্যাকাউন্ট সংখ্যা) সুন্দর করে শেয়ার করা যায়।</p>
+      </li>
+      <li>
+        <h3>কমিউনিটি চ্যাট</h3>
+        <p>সব সদস্য মিলে চ্যাট করা যায়; কমিটির সাথে আলাদা ইনবক্সও আছে।</p>
+      </li>
+      <li>
+        <h3>নোটিশ</h3>
+        <p>কমিটির পাঠানো নোটিশ (ছবিসহ) এখানে দেখা যায়।</p>
+      </li>
+      <li>
+        <h3>ইতিহাস</h3>
+        <p>নিজের সব জমা, পেমেন্ট ও কাজের হিসাব "ইতিহাস"-এ থাকে।</p>
+      </li>
+      <li>
+        <h3>নিয়মাবলী</h3>
+        <p>ফাউন্ডেশনের সব নিয়ম অ্যাপের ভেতরেও দেওয়া আছে।</p>
+      </li>
+      <li>
+        <h3>সমস্যা হলে</h3>
+        <p>উপরের যোগাযোগ নম্বরে সভাপতি বা সাধারণ সম্পাদকের সাথে যোগাযোগ করুন। (হিসাবের ব্যাপারে কোষাধ্যক্ষের কাছে নয় — সভাপতি/সাধারণ সম্পাদকের কাছে।)</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="jogajog">
+  <div class="wrap">
+    <h2>যোগাযোগ</h2>
+    <p class="sub">প্রয়োজনে যোগাযোগ করুন — নম্বরে ট্যাপ করলেই কল যাবে</p>
+    <div class="contacts">
+      <a class="contact" href="tel:01918083954">
+        <div class="role">সভাপতি</div>
+        <div class="num">০১৯১৮-০৮৩৯৫৪</div>
+        <div class="call">📞 কল করুন</div>
+      </a>
+      <a class="contact" href="tel:01724514740">
+        <div class="role">সাধারণ সম্পাদক</div>
+        <div class="num">০১৭২৪-৫১৪৭৪০</div>
+        <div class="call">📞 কল করুন</div>
+      </a>
+      <a class="contact" href="tel:01624719976">
+        <div class="role">কোষাধ্যক্ষ</div>
+        <div class="num">০১৬২৪-৭১৯৯৭৬</div>
+        <div class="call">📞 কল করুন</div>
+      </a>
+      <a class="contact" href="tel:01783501943">
+        <div class="role">বিকাশ ও নগদ (পেমেন্ট)</div>
+        <div class="num">০১৭৮৩-৫০১৯৪৩</div>
+        <div class="call">📞 কল করুন</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap end-dl">
+  <a class="btn small" href="https://drive.google.com/file/d/1pcOiwbTV7WxZTNJo26DhRoBczEssejm0/view">📥 ইউজার অ্যাপ ডাউনলোড করুন</a>
+</div>
+
+<footer>
+  <div class="fname">ত্বলাবা ঐক্য ফাউন্ডেশন বাংলাদেশ</div>
+  <p>Students Unity Foundation Bangladesh</p>
+  <p>সকল তথ্য কার্যকরী কমিটি কর্তৃক সংরক্ষিত</p>
+</footer>
+
+</body>
+</html>
